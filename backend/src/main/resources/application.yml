@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cyber_investigation
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+jwt:
+  secret: 40b0804473856b3e70d4f2b5a1b026d3fa7bfb42fb142a7b7489569fa34bbf335e38d72895a127a942fb846dfaa3690d79f006df2a4209930f368936746ef741
+  expiration: 86400000 # 24 hours
